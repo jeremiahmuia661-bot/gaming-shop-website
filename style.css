@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-image: url(../images/futuristic-ninja-digital-art.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+
+h1, h2 {
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style:normal;
+    font-weight:bolder;
+    color:brown;
+    background-color: burlywood;
+    
+
+}
+
+.form-box {
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+     background-color: rgba(0, 0, 0, 0.6); /* Black with 60% opacity */
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    background: rgba(0, 0, 0, 0.6); /* Black with 60% opacity */
+    border-collapse: collapse;
+    color:white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+.total-container {
+    background-color: rgba(0, 0, 0, 0.6); /* Black with 60% opacity */
+    padding: 10px;
+    border-radius: 5px;
+    color: white; /* Make sure the text is readable */
+    margin: 10px 0;
+}
+.sales-record {background-color: rgba(0, 0, 0, 0.6); /* Black with 60% opacity */
+    padding: 10px;
+    border-radius: 5px;
+    color: white; /* Make sure the text is readable */
+    margin: 10px 0;
+}
+.salesbody{
+    background-color: rgba(0, 0, 0, 0.6); /* Black with 60% opacity */
+    
+}
